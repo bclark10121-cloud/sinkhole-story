@@ -34,8 +34,8 @@ Updated 2026-11-21. BC decides the order.
 
 ## Decisions from BC
 
-- 2026-11-19, 7:53 PM: "add a game like donut county". Idea N61.
-- 2026-11-21, 4:20 PM: "i want to start working the game like donut count, N61 in our backlog".
+- 2026-11-19, 7:53 PM: "add a game like [a hole in the ground puzzle game]". Idea N61.
+- 2026-11-21, 4:20 PM: "i want to start working the game like [that hole game], N61 in our backlog".
 - 2026-11-21, 4:23 PM: seaside boardwalk town, clean toy render, plan first then the gray box.
 - 2026-11-21, 4:44 PM, decision page picks: APK icon Beach ball on the rim. Hole look Sandy sinkhole. Start screen scene Low tide. Colors Sunny boardwalk. Title font Rammetto One. Clean toy render. Game Shelf picture Closing time. Start screen music Island Meet and Greet. Gameplay music Chee Zee Beach. Sound effects Soft pops and plops. Calm level Cheekier. Phone controls Floating stick. Tagline "A calm game about a hole with a big appetite". Story frame The fisher's tall tale. Keep Sinkhole Story, no backup yet. Next lot The arcade pier.
 - 2026-11-21, 4:46 PM: yes to the brief and to starting 0.1.
