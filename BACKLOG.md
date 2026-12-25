@@ -7,10 +7,11 @@ Updated 2026-12-25. BC decides the order.
 - 0.1.0 Gray box of the hole (2026-11-21). Plain shapes on one flat lot. The hole moves, things teeter and fall, the hole grows through six sizes and the camera pulls back.
 - 0.2.0 The Snack Shack lot with its real look (2026-11-21). The lot as data with 25 types, Rumble, perched pieces, the golden shell, crabs and gulls, The Haul with pictures, stars, assists, eleven achievements and the fisher's tall tale. Six Meshy models, glossy toy looks, the crumbly hole, the Low tide start screen, Sunny boardwalk colors, Island Meet and Greet and Chee Zee Beach, soft pops and plops, the new icon and the Game Shelf card.
 - 0.3.0 The big gulp (2026-12-25). Three gulp sizes, a wobble and a creak for things too big, one clear growth moment and Rumble as a rolling wave of sand. The fisher's cards with a picture, a name and his joke for each new find. A readable start screen, cream and teal kit screens, dark shapes in The Haul, pictures and Keep exploring on the finish screen, a Credits screen. Fixed: leaving during the ending could lose the lot's stars. Kit 1.33.0.
+- 0.4.0 Match the picture (2026-12-25). The lot now looks like the approved picture: a raised boardwalk with real planks, rolling waves, thick foam, smooth sand without stripes, darker shadows that sit under each toy, a chunkier rim and a closer camera. The Snack Shack, cone sign, ice cream cart, lifeguard chair, rowboat and umbrellas are rebuilt and clean, and the yellow umbrella is fixed. Umbrellas sway, awnings ripple and the boat rocks. Looks only: play, points and saves are the same.
 
 ## Now
 
-- BC plays 0.3.0 on his phone and in a browser.
+- BC plays 0.4.0 on his phone and in a browser.
 
 ## Asked for by BC, not built yet
 
@@ -18,20 +19,24 @@ Updated 2026-12-25. BC decides the order.
 
 ## Ideas to choose from (BC picks by number)
 
-1. Close the look gaps from the 0.2 look check: a raised boardwalk deck, a closer camera so toys read bigger, rolling 3D waves, darker contact shadows, a chunkier hole lip.
+1. Done in 0.4.0.
 2. Sunny boardwalk colors on the talk box too. Settings, slots, Records and Controls have them since 0.3.0.
 3. Photo mode at the end of a lot (kit K10).
 4. A harbor lot. New trick: fill up with water so things float.
 5. A campground lot at dusk. New trick: a glow that shows hidden things.
 6. A free play lot with every item unlocked so far.
 7. A livelier lot: more big things near the end, so it lasts longer, and four or five chain reactions, such as a gull that dives for the dropped cone.
-8. Match the picture: idea 1 plus swaying umbrellas, a flapping awning, a rocking boat, cleaner cart and shack models and a fixed yellow umbrella.
+8. Done in 0.4.0.
 
 ## Small fixes found in the 0.3.0 review
 
 - A crab or gull swallowed in the moment after the shack goes in pops out by itself, and the finale then skips popping out the others.
 - When the finish screen comes back by itself, a quick A press meant for Rumble can land on Play again.
-- With Larger text in a 1024 x 768 window the fisher's card can touch the sand rim of a large hole.
+
+## Small fixes found in the 0.4.0 review
+
+- On Low picture a faint gray smear can show where the foam round the hole meets the foam on the shore.
+- With more than 16 things pushed up against the boardwalk, the farthest ones can float a little above the drawn sand.
 
 ## Later
 
@@ -54,3 +59,4 @@ Updated 2026-12-25. BC decides the order.
 - 2026-11-21, 6:10 PM, 0.2 look picks: The look of the lot Glossy plastic. The Snack Shack Classic stand. The hole Crumbly rim. The fisher The bucket hat. Crabs and gulls Round and cheerful. APK icon From straight above. Big pieces made in Meshy: six pieces, about 210 credits.
 - 2026-12-24: BC picked "The big gulp" as 0.3.0, then "add your changes to staging, dont release or test yet". The build is on hold.
 - 2026-12-24: "resume 0.3.0", then "release 0.3.0 once the tests pass".
+- 2026-12-25: BC picked "Match the picture" as 0.4.0.
