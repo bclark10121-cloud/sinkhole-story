@@ -14,7 +14,8 @@ Sinkhole Story is an original game. The hole, the lot, the small items, the crab
 ## Art made for this game
 
 - Concept pictures, the icon picture and the fisher's portrait (cut to a round picture with `tools/make_portrait.py`): made for this game with Google Gemini image models (Nano Banana Pro) through `tools/nano_banana.py`, from original prompts, on 2026-11-21 (G8.3, G8.8).
-- Six 3D models (Snack Shack, giant cone sign, ice cream cart, lifeguard chair, rowboat and beach umbrella): made for this game through Meshy image to 3D from those original pictures, private licence, on 2026-11-21. Shrunk for phones with glTF Transform.
+- Eight 3D models (Snack Shack, giant cone sign, ice cream cart, lifeguard chair, rowboat and three beach umbrellas): original work, built for this game from code in Blender with `tools/blender/make_toys.py` on 2026-12-25. They replaced the Meshy models of 0.2 and 0.3, and no Meshy model is left in the game.
+- Fourteen more 3D models (soda can, five surfboards, coin telescope, popcorn cart, sand castle, flamingo float, seahorse ride, giant rubber duck, beach huts and bandstand): original work, built for this game from code in Blender with `tools/blender/lot_toys.py` on 2026-12-25.
 
 ## Sounds made for this game
 
@@ -29,4 +30,4 @@ Sinkhole Story is an original game. The hole, the lot, the small items, the crab
 
 - Godot Engine 4.7. https://godotengine.org (MIT licence)
 - Jolt Physics, part of Godot. https://github.com/jrouwe/JoltPhysics (MIT licence)
-- glTF Transform. https://gltf-transform.dev (MIT licence)
+- Blender 5.3. https://www.blender.org (GNU GPL. The models made with it are ours)
